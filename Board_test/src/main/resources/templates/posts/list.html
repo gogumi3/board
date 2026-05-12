@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>게시글 목록</title>
+</head>
+<body>
+
+<h1>게시판</h1>
+
+<a href="/posts/write">글쓰기</a>
+
+<hr>
+
+<div th:each="post : ${posts}">
+    <p>
+        <a th:href="@{/posts/{id}(id=${post.id})}"
+           th:text="${post.title}"></a>
+    </p>
+
+    <small th:text="${post.writer}"></small>
+    <hr>
+</div>
+
+</body>
+</html>

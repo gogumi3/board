@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>게시글 상세</title>
+</head>
+<body>
+
+<h1 th:text="${post.title}"></h1>
+
+<p>
+    작성자:
+    <span th:text="${post.writer}"></span>
+</p>
+
+<hr>
+
+<div th:text="${post.content}"></div>
+
+<hr>
+
+<a th:href="@{/posts/{id}/edit(id=${post.id})}">
+    수정
+</a>
+
+<form th:action="@{/posts/{id}/delete(id=${post.id})}"
+      method="post">
+
+    <button type="submit">삭제</button>
+
+</form>
+
+<br>
+
+<a href="/posts">목록</a>
+
+</body>
+</html>

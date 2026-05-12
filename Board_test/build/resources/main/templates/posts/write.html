@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>글쓰기</title>
+</head>
+<body>
+
+<h1>글쓰기</h1>
+
+<form action="/posts" method="post">
+
+    <div>
+        제목:
+        <input type="text" name="title">
+    </div>
+
+    <br>
+
+    <div>
+        작성자:
+        <input type="text" name="writer">
+    </div>
+
+    <br>
+
+    <div>
+        내용:
+        <textarea name="content"></textarea>
+    </div>
+
+    <br>
+
+    <button type="submit">저장</button>
+
+</form>
+
+</body>
+</html>
